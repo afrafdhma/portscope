@@ -1,0 +1,14 @@
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+portscope
+.DS_Store
+.done
+.published
+.env
+target/
+__pycache__/
